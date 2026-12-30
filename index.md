@@ -20,6 +20,8 @@ Ford OBD2 Diagnostics needs no account and does not send your name, location or 
 
 **Voice alerts.** Spoken alerts use the text-to-speech engine installed on the device. No audio is recorded.
 
+**Voice input (Android).** When you dictate a report note or arrange the Plus screen by voice, Android's own speech window opens. The app does not ask for microphone permission and receives no audio; it only receives the recognised text. The speech service on your phone (Google on most phones) turns speech into text under its own privacy rules. Using this feature is optional.
+
 **Feedback and exports.** Reports, logs, or feedback messages that you export yourself are shared only when the user explicitly chooses an export, share, or send-feedback action, and only with the recipient the user selects. Data stored locally by the app can be removed by clearing app data or uninstalling the app.
 
 **Scope.** This app is intended for OBD2/EOBD-readable Ford vehicles. It is an independent app and is not affiliated with or endorsed by Ford.
@@ -28,7 +30,7 @@ Ford OBD2 Diagnostics needs no account and does not send your name, location or 
 
 **Sending data for support (optional, Android only)**
 
-After the first scan of the control units the app asks once: "Allow sending data to help support". Unless you choose "Allow", nothing is sent, the app works the same and the question does not come back. If you allow it, finished scans are sent to us by themselves; without internet they wait on your phone and are sent later. You can switch this on or off in the settings at any time. The legal basis is your consent. The purpose is to learn which control unit answers what at which address, so that we can improve the app's vehicle support and fix faults.
+At its first start the app asks whether you want to share data to help support. Unless you choose "Share data", nothing is sent and the app works the same. If you go back without answering, it asks once more at the next start. If you allow it, finished scans are sent to us by themselves; without internet they wait on your phone and are sent later. You can switch this on or off in the settings at any time. The legal basis is your consent. The purpose is to learn which control unit answers what at which address, so that we can improve the app's vehicle support and fix faults.
 
 What is sent: app name and version, the phone's operating system, the make, model, year, engine and fuel type you chose, the protocol, the adapter's type text, the addresses of the control units and their replies to read requests (fault codes, part and software numbers), reply times and a random record number. If you allowed sending, on a diesel the identity of the engine control unit (part, hardware and software numbers) and the values of the particulate filter (DPF) are also read during a scan and sent. With the record we keep only the day it arrived, not the time.
 
@@ -48,9 +50,11 @@ Ford OBD2 Diagnostics hesap istemez; adınızı, konumunuzu veya şasi numaranı
 
 **Yapay zekâ arıza kodu açıklaması (isteğe bağlı, yalnızca Android).** Kullanıcı bir arıza kodunu açıp yapay zekâ açıklaması istediğinde ve uygulamadaki onay penceresinde izin verdiyse, uygulama arıza kodunu, kısa açıklamasını, araç markasını, uygulama dilini ve rastgele bir kurulum kimliğini sunucumuza (ai.turcoder26.com, Cloudflare) gönderir. Sunucu kod, açıklama, marka ve dili Anthropic, PBC'ye iletir; açıklamayı Anthropic'in Claude modeli yazar. Kurulum kimliği Anthropic'e gönderilmez; cihazdan veya kullanıcıdan türetilmeyen rastgele bir değerdir ve yalnızca günlük kullanım sınırı için kullanılır, 48 saat sonra silinir. Açıklamalar kimlik olmadan koda göre en fazla 30 gün önbellekte tutulur. Kullanıcı bir açıklamayı hatalı diye bildirirse bildirim ve açıklama en fazla 180 gün saklanır. Ad, e-posta, konum, şasi numarası veya canlı araç verisi gönderilmez. Kullanıcı onayı uygulamada istediği zaman geri alabilir; sonrasında hiçbir şey gönderilmez.
 
+**Sesle giriş (Android).** Rapor notunu söyleyerek yazdırırken ve Plus ekranını sesle düzenlerken Android'in kendi konuşma penceresi açılır. Uygulama mikrofon izni istemez ve ses kaydı almaz; yalnızca yazıya çevrilen metni alır. Sesin yazıya çevrilmesini telefonunuzdaki konuşma hizmeti (çoğu telefonda Google) kendi gizlilik kurallarına göre yapar. Bu özelliği kullanmak zorunda değilsiniz.
+
 **Destek için veri gönderimi (isteğe bağlı, yalnızca Android)**
 
-Uygulama, ilk beyin taramasından sonra bir kez "Destek için veri gönderimine izin ver" diye sorar. "İzin ver" demezsen hiçbir şey gönderilmez, uygulama aynı şekilde çalışır ve soru tekrar gelmez. İzin verirsen biten taramalar kendiliğinden bize gönderilir; internet yoksa telefonunda bekler ve sonra gönderilir. İzni Ayarlar bölümünden istediğin zaman açıp kapatabilirsin. Dayanağımız senin onayındır. Amacımız, hangi beynin hangi adreste ne cevap verdiğini öğrenip uygulamanın araç desteğini geliştirmek ve hataları gidermektir.
+Uygulama, ilk açılışta destek için veri paylaşmak isteyip istemediğini sorar. "Veri paylaş" demezsen hiçbir şey gönderilmez ve uygulama aynı şekilde çalışır. Cevap vermeden geri dönersen bir sonraki açılışta bir kez daha sorulur. İzin verirsen biten taramalar kendiliğinden bize gönderilir; internet yoksa telefonunda bekler ve sonra gönderilir. İzni Ayarlar bölümünden istediğin zaman açıp kapatabilirsin. Dayanağımız senin onayındır. Amacımız, hangi beynin hangi adreste ne cevap verdiğini öğrenip uygulamanın araç desteğini geliştirmek ve hataları gidermektir.
 
 Gönderilenler: uygulama adı ve sürümü, telefonun işletim sistemi, seçtiğin marka, model, yıl, motor ve yakıt tipi, kullanılan protokol, adaptörün tip bilgisi, beyinlerin adresleri ve okuma isteklerine verdikleri cevaplar (arıza kodları, parça ve yazılım numaraları), cevap süreleri ve rastgele üretilen bir kayıt numarası. İzin verdiysen dizel araçta tarama sırasında motor beyninin kimliği (parça, donanım ve yazılım numaraları) ve partikül filtresi (DPF) değerleri de okunur ve gönderilir. Kaydın yanında yalnızca geldiği gün tutulur, saat tutulmaz.
 
