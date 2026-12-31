@@ -4,6 +4,8 @@ title: Ford OBD2 Diagnostics - Privacy Policy
 
 # Ford OBD2 Diagnostics - Privacy Policy
 
+Other languages: [Deutsch](de/) · [Français](fr/) · [Español](es/) · [Italiano](it/) · [Português](pt/) · [Polski](pl/) · [Ελληνικά](el/) · [Русский](ru/) · [Українська](uk/) · [العربية](ar/) · [日本語](ja/) · [中文](zh/)
+
 Last updated: December 26, 2026
 
 Ford OBD2 Diagnostics needs no account and does not send your name, location or chassis number (VIN) to the developer.
